@@ -1,0 +1,101 @@
+* {
+  color: white;
+}
+body {
+  background-color: black;
+  font-family: Arial, Helvetica, sans-serif;
+  overflow: hidden;
+}
+.search-container {
+  width: fit-content;
+  margin: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.search-container__search {
+  padding: 5px;
+  border-radius: 5px;
+  background-color: black;
+  box-shadow: 0px 0px 4px gray;
+  margin: 5px 0;
+  transition: box-shadow 0.3s;
+}
+.search-container__search:focus,
+.search-container__search:hover,
+.search-container-pagination__prev-btn:hover,
+.search-container-pagination__next-btn:hover {
+  cursor: pointer;
+  box-shadow: 0px 0px 10px white;
+  transition: box-shadow 0.3s;
+}
+.search-container-pagination {
+  width: 100%;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.search-container-pagination__prev-btn,
+.search-container-pagination__next-btn {
+  border-radius: 5px;
+  padding: 5px 20px;
+  background-color: black;
+  box-shadow: 0px 0px 4px gray;
+  transition: box-shadow 0.3s;
+}
+.search-container-pagination__prev-btn:active,
+.search-container-pagination__next-btn:active {
+  box-shadow: 0px 0px 4px gray;
+}
+.search-container-pagination__prev-btn:disabled,
+.search-container-pagination__next-btn:disabled {
+  cursor: auto;
+  background-color: rgb(24, 24, 24);
+  color: rgb(143, 143, 143);
+  box-shadow: none;
+}
+.cards-wrapper {
+  display: flex;
+  flex-direction: column;
+  margin: 20px;
+}
+.cards {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+.cards-card {
+  width: 110px;
+  height: 170px;
+  font-size: 14px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  box-shadow: 0px 0px 8px;
+  border-radius: 10px;
+  transition: transform 0.3s;
+}
+.cards-card:hover {
+  transform: scale(1.15);
+  transition: transform 0.3s;
+}
+.cards-card__img {
+  max-width: 100%;
+  border-radius: 10px 10px 0px 0px;
+}
+.cards-card__name {
+  text-align: center;
+  margin: auto;
+}
+.card-info {
+  font-size: 10px;
+  background-color: rgba(29, 29, 29, 0.8);
+  margin-top: 20px;
+}
+.loader {
+  margin: 0 auto;
+}
+.error {
+  margin: 10px;
+}
