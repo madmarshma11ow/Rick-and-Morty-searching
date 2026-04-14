@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="reset.css" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Rick & Morty searching</title>
+  </head>
+  <body>
+    <div class="search-container">
+      <h2 class="search-container__header">Searching Rick & Morty</h2>
+      <input
+        class="search-container__search"
+        type="text"
+        name="name"
+        id="name"
+        placeholder="Enter name..."
+        value=""
+      />
+      <div class="search-container-pagination">
+        <button disabled class="search-container-pagination__prev-btn">
+          prev
+        </button>
+        <span class="search-container-pagination-info"></span>
+        <button disabled class="search-container-pagination__next-btn">
+          next
+        </button>
+      </div>
+    </div>
+    <div class="cards-wrapper">
+      <div class="cards"></div>
+      <div class="card-info">
+        <pre class="card-info__json"></pre>
+      </div>
+    </div>
+
+    <img
+      class="loader"
+      style="display: none"
+      src="./loader.gif"
+      alt=""
+    />
+    <span class="error"></span>
+    <script src="./index.js"></script>
+  </body>
+</html>
